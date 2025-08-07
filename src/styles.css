@@ -1,0 +1,93 @@
+.todo-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background: #fff;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+li label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+li input[type="checkbox"] {
+  transform: scale(1.2);
+}
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-buttons button {
+  padding: 8px 12px;
+  border: none;
+  background-color: #ddd;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.filter-buttons .active-filter {
+  background-color: #4caf50;
+  color: white;
+}
+li input[type="text"] {
+  font-size: 16px;
+  padding: 4px;
+  width: 100%;
+}
+em {
+  font-size: 0.9em;
+  color: #888;
+  margin-left: 8px;
+}
+.search-group input,
+.input-group input[type="text"],
+.input-group input[type="date"] {
+  padding: 10px;
+  margin: 5px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
