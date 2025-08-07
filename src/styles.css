@@ -1,10 +1,23 @@
-.todo-container {
-  max-width: 400px;
-  margin: 50px auto;
-  padding: 20px;
-  background: #f4f4f4;
-  border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #f9f9f9, #e0f7fa);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #0077cc;
+  margin-bottom: 1rem;
 }
 
 .input-group {
@@ -13,46 +26,34 @@
   margin-bottom: 20px;
 }
 
-input {
+.search-group {
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
   flex: 1;
   padding: 10px;
   font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
 }
 
 button {
-  padding: 10px;
+  padding: 10px 16px;
   font-size: 16px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
   cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
+button:hover {
+  background-color: #005fa3;
+  transform: scale(1.02);
 }
 
-li {
-  display: flex;
-  justify-content: space-between;
-  padding: 8px;
-  background: #fff;
-  margin-bottom: 10px;
-  border-radius: 4px;
-}
-
-li.completed span {
-  text-decoration: line-through;
-  color: gray;
-}
-li label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  cursor: pointer;
-}
-
-li input[type="checkbox"] {
-  transform: scale(1.2);
-}
 .filter-buttons {
   display: flex;
   justify-content: center;
@@ -72,22 +73,61 @@ li input[type="checkbox"] {
   background-color: #4caf50;
   color: white;
 }
-li input[type="text"] {
-  font-size: 16px;
-  padding: 4px;
-  width: 100%;
+
+.task-list {
+  list-style: none;
+  padding: 0;
 }
-em {
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  background: #fff;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.task-item:hover {
+  background-color: #f1faff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.task-item.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task-item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.task-item input[type="checkbox"] {
+  transform: scale(1.2);
+}
+
+.task-item em {
   font-size: 0.9em;
   color: #888;
   margin-left: 8px;
 }
-.search-group input,
-.input-group input[type="text"],
-.input-group input[type="date"] {
-  padding: 10px;
-  margin: 5px;
-  font-size: 16px;
-  border-radius: 4px;
-  border: 1px solid #ccc;
+
+@media (max-width: 500px) {
+  .container {
+    margin: 20px;
+    padding: 1rem;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  .filter-buttons {
+    flex-wrap: wrap;
+  }
 }
